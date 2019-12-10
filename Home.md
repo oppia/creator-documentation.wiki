@@ -8,6 +8,10 @@ Oppia uses Read the Docs as the hosting platform. Read the Docs hosts documentat
 
 Sphinx takes a bunch of text files written in reST and renders it as HTML. The files are then pushed to the creator-documentation repository. As Oppia's Read the Docs account is connected or 'hooked' to the repository, the docs are automatically integrated into the platform.
 
+The diagram below summarizes this workflow:
+
+![Sphinx Workflow](https://techwritingmatters.com/wp-content/uploads/2019/09/Sphinx_workflow_git-3.png)
+
 ## Steps involved in contributing
 
 The following covers all the steps you need to do to get up and running.
