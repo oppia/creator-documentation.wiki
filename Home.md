@@ -13,7 +13,7 @@ Sphinx takes a bunch of text files written in reST and renders it as HTML. The f
 The following covers all the steps you need to do to get up and running.
 
 1. [Forking and cloning the creator-documentation repository](https://github.com/oppia/creator-documentation/wiki/Fork-and-Clone)
-2. Setting up a virtual environment
+2. [Setting up a virtual environment](https://github.com/oppia/creator-documentation/wiki/Installing-a-virtual-environment)
 3. Installing Sphinx
 4. Writing in reStructuredText
 5. Submitting a pull request
