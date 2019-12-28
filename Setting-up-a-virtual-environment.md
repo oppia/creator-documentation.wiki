@@ -8,7 +8,7 @@ This step involves three stages:
 # Installing a virtual environment
 
 1. Ensure you have `Python 3.6` and `pip` already installed. You can check by running `python --version`and `pip --version`.
-2. If you're using a Python version older than 3.3, ensure you have `virtualenv` installed. If you don't, run `pip install virtualenv`. If you are using version 3.3 or newer, the module `venv` will already be installed for you, so you can skip this step.
+2. If you're using a Python version older than 3.3, the module you need is `virtualenv`. If you don't have this already installed, run `pip install virtualenv`. If you are using version 3.3 or newer, the module you need is `venv` and it will already be installed for you — so you can skip this step.
 
 # Create a virtual environment
 1. In the command line, navigate to the folder that was created when you cloned the creator-documentation repository: `cd creator-documentation`
