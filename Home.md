@@ -16,6 +16,6 @@ The files are then pushed to the creator-documentation repository. As Oppia's Re
 The way for new contributors to propose changes to the documentation is to fork the repository on GitHub and then submit a pull request after making the changes to the .rst files in the repository. When the pull request is merged, it will trigger a rebuild of the online documentation. The following covers all the steps you need to do to get up and running.
 
 1. [Forking and cloning the creator-documentation repository](https://github.com/oppia/creator-documentation/wiki/Fork-and-Clone)
-2. Editing the documentation (.rst files)
+2. [Editing the documentation (.rst files)](https://github.com/oppia/creator-documentation/wiki/Editing-the-documentation)
 3. Running a local build in HTML
 4. Submitting a pull request
