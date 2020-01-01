@@ -1,6 +1,16 @@
-This repository contains the source files of Oppia's documentation written in reStructuredText (reST) markup language. These files are parsed with the Sphinx documentation builder to build the HTML documentation on the hosting website.
+Before editing or making any changes, you will first need to create a new branch in which to do your work.
+# Creating a new branch
+
+1. Choose a descriptive branch name. It should be lowercase and hyphen-separated, such as `fuzzy-rules`. Also, it shouldn't start with `hotfix` or `release`. 
+3. Create the branch from develop:   
+`git checkout develop`   
+`git checkout -b your-branch-name`
+
+Creating a new branch is like doing a 'Save As' — the content from the `develop` branch is copied over into the new one.
 
 # Writing in reStructuredText
+This repository contains the source files of Oppia's documentation written in reStructuredText (reST) markup language. These files are parsed with the Sphinx documentation builder to build the HTML documentation on the hosting website.
+
 reStructuredText is an easy-to-read plain text markup syntax. This [document](https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html) provides an exhaustive list of the different markup specifications for this language. 
 
 For a more condensed explanation that focuses on the main formatting requirements you would need for Oppia's documentation, you can [watch this video](https://youtu.be/DSIuLnoKLd8?t=75) or read about the [main markup specifications](https://techwritingmatters.com/documenting-with-sphinx-tutorial-part-3-writing#Writing_with_reStructuredText), such as how to make something bold, add bullet points etc. See how things are done in the existing pages and adapt them to your needs.
